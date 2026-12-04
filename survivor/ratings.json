@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "source": "Claude API - web search synthesis",
   "players": {
     "Aaliyah Puglia": {
@@ -18,7 +18,7 @@
       "eliminatedWeek": 2
     },
     "Angelica \"Jelly\" Loblack": {
-      "rating": 3,
+      "rating": 2,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -33,9 +33,9 @@
       "eliminatedWeek": 10
     },
     "Cristian Chavez": {
-      "rating": 4,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 7,
+      "status": "OUT",
+      "eliminatedWeek": 11
     },
     "Danny Kilby": {
       "rating": 12,
@@ -43,12 +43,12 @@
       "eliminatedWeek": 8
     },
     "Devin Way": {
-      "rating": 2,
+      "rating": 3,
       "status": "IN",
       "eliminatedWeek": null
     },
     "Eric Macksoud": {
-      "rating": 7,
+      "rating": 6,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -78,7 +78,7 @@
       "eliminatedWeek": 10
     },
     "Mike Pinsky": {
-      "rating": 5,
+      "rating": 4,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -103,11 +103,11 @@
       "eliminatedWeek": null
     },
     "Thien An Nguyen": {
-      "rating": 6,
+      "rating": 5,
       "status": "IN",
       "eliminatedWeek": null
     }
   },
-  "episode": 10,
-  "commentary": "Episode 10, titled 'Sorting Hogs,' was a double-elimination night that cemented Sharonda Cox as the dominant strategic force in the game. At the first Tribal Council, Sharonda orchestrated a 7-1-1 vote that sent Maggie Nestor \u2014 who had been pressing Devin about his fake idol and was building a threat-eliminating coalition \u2014 to the jury in 9th place. Only Maggie and Thien An were left out of the vote, underscoring Sharonda's remarkable reach across multiple alliances: her secret Helicopter Alliance with Devin and Jelly, her OG Savu bond with Carter and Cristian, and her control over Eric. At the second Tribal Council, Sharonda again outmaneuvered the field, flipping the vote onto Carter despite Carter holding an unplayed hidden immunity idol, eliminating him 5-2-1 and sending him to the jury in 8th place with his idol still in his pocket \u2014 a catastrophic error that Jeff Probst publicly broke down afterward.\n\nSharonda remains the clear top-ranked player entering the final seven. She is the only castaway with a foot in every remaining alliance, jury relationships with virtually every eliminated player, and two consecutive Tribal Councils worth of proof that she can bend the vote to her will without anyone fully understanding her role. Devin Way rises to second: his fake idol gambit survived scrutiny and, with Maggie gone, the heat on him has cooled somewhat, and his core Helicopter Alliance with Sharonda and Jelly remains the strongest trio in the game. Jelly holds third \u2014 her bold earlier moves earn jury respect, and her tight bond with both Devin and Sharonda gives her multiple paths to the end, though her high profile keeps her a target. Cristian jumps to fourth after winning the second immunity challenge in impressive fashion, displaying both physical and social dexterity, though he was left confused about who actually ran the Carter vote, suggesting Sharonda is a step ahead of him.\n\nMike Pinsky slots fifth \u2014 a two-time individual immunity winner this season who is playing both sides but lacks the deeper alliance infrastructure to make a true run at the title. Thien An Nguyen falls to sixth: she was left out of both votes in this episode, her closest ally Maggie is now gone, and while her competitive fire is evident, she is currently isolated and scrambling. Eric Macksoud rounds out the rankings in seventh \u2014 consistently in the middle and hard to read, he has avoided the vote-off spotlight, but his apparent role as Sharonda's instrument rather than an independent operator limits his ceiling and jury narrative heading into the endgame."
+  "episode": 11,
+  "commentary": "Episode 11 of Survivor 51 was arguably Sharonda Cox's most dominant showing yet. She won a grueling journey challenge to claim the Safety Without Choice advantage, then followed it up by winning the immunity challenge. At Tribal Council she deployed the Safety Without Choice to send Devin Way away safe but voteless, neutering the biggest strategic threat in the room while keeping her own hands clean. The episode also flushed Carter Krull's hidden immunity idol out of the game \u2014 Cristian Chavez was voted out 4-2 with it still in his pocket, having been lulled into a false sense of security when Eric Macksoud's last-minute scheming appeared to redirect the target onto Eric himself. It was a staggering blunder that ended Cristian's game and permanently removed an idol from play.\n\nSharonda retains the top ranking by a wide margin. She has now personally engineered or co-engineered three consecutive eliminations, owns strong jury relationships, won individual immunity, and wielded an advantage flawlessly \u2014 all in a single episode. Her edit and strategic throughline are pointing squarely toward a winner. Jelly moves up to second: she successfully extracted Devin's Extra Vote by feeding him a false Knowledge Is Power scare, flipped intelligence about Devin's plans into credit with Cristian, and ended the episode holding an Extra Vote advantage. She is playing both sides with precision and has a growing r\u00e9sum\u00e9. Devin drops to third; he remains a physical and strategic threat with demonstrated move-making ability, but losing his Extra Vote through a Jelly-orchestrated con and being sidelined at the critical Tribal Council by Sharonda's advantage undercuts his positioning. Mike holds fourth \u2014 steady and jury-safe, but increasingly a passenger in an episode dominated by others. Thien An is fifth; with Maggie and Carter gone she is truly alone and will need to win challenges or find cracks to survive deep. Eric falls to sixth after a chaotic episode in which he blew up plans at Tribal Council, saw his Shot in the Dark come back not safe, and drew the ire of the dominant Helicopter Alliance \u2014 he is squarely on the outs heading into the Final 6."
 }
