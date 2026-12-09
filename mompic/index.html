@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mom Pictures</title>
+<style>
+  :root { color-scheme: light dark; --bg:#faf8f5; --fg:#222; --muted:#777; --card:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161616; --fg:#eee; --muted:#999; --card:#222; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--fg); }
+  header { padding: 2rem 1.5rem 1rem; max-width: 1400px; margin: 0 auto; }
+  h1 { margin:0; font-weight:600; }
+  header p { margin:.25rem 0 0; color:var(--muted); }
+  .grid { display:grid; gap:12px; padding: 1rem 1.5rem 3rem; max-width:1400px; margin:0 auto;
+          grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+  .item { background:var(--card); border-radius:8px; overflow:hidden; cursor:pointer; border:0; padding:0;
+          color:inherit; font:inherit; text-align:left; box-shadow:0 1px 3px rgba(0,0,0,.12);
+          transition: transform .15s, box-shadow .15s; position:relative; }
+  .item:hover, .item:focus-visible { transform: translateY(-2px); box-shadow:0 4px 12px rgba(0,0,0,.2); }
+  .item img { display:block; width:100%; aspect-ratio:1; object-fit:cover; background:#ccc; }
+  .item span { display:block; padding:.5rem .6rem; font-size:.85rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .play { position:absolute; top:8px; right:8px; background:rgba(0,0,0,.6); color:#fff; border-radius:4px; padding:2px 6px; font-size:.75rem; }
+  .lightbox { position:fixed; inset:0; background:rgba(0,0,0,.92); display:none; align-items:center; justify-content:center; flex-direction:column; z-index:10; }
+  .lightbox.open { display:flex; }
+  .lightbox img, .lightbox video { max-width:92vw; max-height:84vh; object-fit:contain; }
+  .lightbox .cap { color:#ddd; margin-top:.75rem; }
+  .lightbox .cap a { color:#aaa; margin-left:.75rem; font-size:.85rem; }
+  .lightbox button { position:absolute; background:none; border:0; color:#fff; font-size:2.5rem; cursor:pointer; padding:1rem; opacity:.7; }
+  .lightbox button:hover { opacity:1; }
+  .close { top:0; right:0; } .prev { left:0; top:50%; transform:translateY(-50%); } .next { right:0; top:50%; transform:translateY(-50%); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mom Pictures</h1>
+  <p id="count"></p>
+</header>
+<main class="grid" id="grid"></main>
+
+<div class="lightbox" id="lb" role="dialog" aria-modal="true">
+  <button class="close" aria-label="Close">&times;</button>
+  <button class="prev" aria-label="Previous">&#8249;</button>
+  <div id="lbMedia"></div>
+  <div class="cap"><span id="lbTitle"></span><a id="lbLink" target="_blank">open original</a></div>
+  <button class="next" aria-label="Next">&#8250;</button>
+</div>
+
+<script>
+const items = [
+{
+"src": "aa%20and%20as%20outside.JPG",
+"thumb": "thumbs/aa%20and%20as%20outside.jpg",
+"title": "aa and as outside",
+"video": false
+},
+{
+"src": "aa%20as%20with%20mom%20-%20bday.JPG",
+"thumb": "thumbs/aa%20as%20with%20mom%20-%20bday.jpg",
+"title": "aa as with mom - bday",
+"video": false
+},
+{
+"src": "AA%20with%20glasses.JPG",
+"thumb": "thumbs/AA%20with%20glasses.jpg",
+"title": "AA with glasses",
+"video": false
+},
+{
+"src": "AA.png",
+"thumb": "thumbs/AA.jpg",
+"title": "AA",
+"video": false
+},
+{
+"src": "AE-Erin.JPG",
+"thumb": "thumbs/AE-Erin.jpg",
+"title": "AE-Erin",
+"video": false
+},
+{
+"src": "Alex%20Em%20Pumkin%20hat.png",
+"thumb": "thumbs/Alex%20Em%20Pumkin%20hat.jpg",
+"title": "Alex Em Pumkin hat",
+"video": false
+},
+{
+"src": "Alex%20Young.png",
+"thumb": "thumbs/Alex%20Young.jpg",
+"title": "Alex Young",
+"video": false
+},
+{
+"src": "Amy%20%282%29.JPG",
+"thumb": "thumbs/Amy%20%282%29.jpg",
+"title": "Amy (2)",
+"video": false
+},
+{
+"src": "Amy.JPG",
+"thumb": "thumbs/Amy.jpg",
+"title": "Amy",
+"video": false
+},
+{
+"src": "as%20steelers%20nightgown.JPG",
+"thumb": "thumbs/as%20steelers%20nightgown.jpg",
+"title": "as steelers nightgown",
+"video": false
+},
+{
+"src": "Cancillas.JPG",
+"thumb": "thumbs/Cancillas.jpg",
+"title": "Cancillas",
+"video": false
+},
+{
+"src": "Chase%20dog%20masks.png",
+"thumb": "thumbs/Chase%20dog%20masks.jpg",
+"title": "Chase dog masks",
+"video": false
+},
+{
+"src": "Chase%20Hospital%20Pics%20July%202010%20%2879%29.jpg",
+"thumb": "thumbs/Chase%20Hospital%20Pics%20July%202010%20%2879%29.jpg",
+"title": "Chase Hospital Pics July 2010 (79)",
+"video": false
+},
+{
+"src": "Chase%20masks.png",
+"thumb": "thumbs/Chase%20masks.jpg",
+"title": "Chase masks",
+"video": false
+},
+{
+"src": "Chase%20outside.png",
+"thumb": "thumbs/Chase%20outside.jpg",
+"title": "Chase outside",
+"video": false
+},
+{
+"src": "ChaseAud.JPG",
+"thumb": "thumbs/ChaseAud.jpg",
+"title": "ChaseAud",
+"video": false
+},
+{
+"src": "ChaseStanding.png",
+"thumb": "thumbs/ChaseStanding.jpg",
+"title": "ChaseStanding",
+"video": false
+},
+{
+"src": "Chuck%20Dusty%20Emily.png",
+"thumb": "thumbs/Chuck%20Dusty%20Emily.jpg",
+"title": "Chuck Dusty Emily",
+"video": false
+},
+{
+"src": "CollinAB.png",
+"thumb": "thumbs/CollinAB.jpg",
+"title": "CollinAB",
+"video": false
+},
+{
+"src": "Dad%20from%20Memory.png",
+"thumb": "thumbs/Dad%20from%20Memory.jpg",
+"title": "Dad from Memory",
+"video": false
+},
+{
+"src": "Dad.JPG",
+"thumb": "thumbs/Dad.jpg",
+"title": "Dad",
+"video": false
+},
+{
+"src": "DadCheek.JPG",
+"thumb": "thumbs/DadCheek.jpg",
+"title": "DadCheek",
+"video": false
+},
+{
+"src": "DadKiss.JPG",
+"thumb": "thumbs/DadKiss.jpg",
+"title": "DadKiss",
+"video": false
+},
+{
+"src": "DadWedding.png",
+"thumb": "thumbs/DadWedding.jpg",
+"title": "DadWedding",
+"video": false
+},
+{
+"src": "emily%20born.JPG",
+"thumb": "thumbs/emily%20born.jpg",
+"title": "emily born",
+"video": false
+},
+{
+"src": "Emily%20stand%20sit.png",
+"thumb": "thumbs/Emily%20stand%20sit.jpg",
+"title": "Emily stand sit",
+"video": false
+},
+{
+"src": "EmilyDiploma.JPG",
+"thumb": "thumbs/EmilyDiploma.jpg",
+"title": "EmilyDiploma",
+"video": false
+},
+{
+"src": "EmilyHat.JPG",
+"thumb": "thumbs/EmilyHat.jpg",
+"title": "EmilyHat",
+"video": false
+},
+{
+"src": "EmilyPicnic.JPG",
+"thumb": "thumbs/EmilyPicnic.jpg",
+"title": "EmilyPicnic",
+"video": false
+},
+{
+"src": "EmilyStanding.JPG",
+"thumb": "thumbs/EmilyStanding.jpg",
+"title": "EmilyStanding",
+"video": false
+},
+{
+"src": "Eric%20Erin%20Van%20Chris.png",
+"thumb": "thumbs/Eric%20Erin%20Van%20Chris.jpg",
+"title": "Eric Erin Van Chris",
+"video": false
+},
+{
+"src": "Eric%20Van%20E%20Wedding.png",
+"thumb": "thumbs/Eric%20Van%20E%20Wedding.jpg",
+"title": "Eric Van E Wedding",
+"video": false
+},
+{
+"src": "Eric%20Van%20Small%20Steelers.png",
+"thumb": "thumbs/Eric%20Van%20Small%20Steelers.jpg",
+"title": "Eric Van Small Steelers",
+"video": false
+},
+{
+"src": "Eric%20young.png",
+"thumb": "thumbs/Eric%20young.jpg",
+"title": "Eric young",
+"video": false
+},
+{
+"src": "Eric.png",
+"thumb": "thumbs/Eric.jpg",
+"title": "Eric",
+"video": false
+},
+{
+"src": "EricMask.JPG",
+"thumb": "thumbs/EricMask.jpg",
+"title": "EricMask",
+"video": false
+},
+{
+"src": "EricVanSteeler.JPG",
+"thumb": "thumbs/EricVanSteeler.jpg",
+"title": "EricVanSteeler",
+"video": false
+},
+{
+"src": "Erin%20and%20Chase%20outside.png",
+"thumb": "thumbs/Erin%20and%20Chase%20outside.jpg",
+"title": "Erin and Chase outside",
+"video": false
+},
+{
+"src": "Erin%20and%20Chase.png",
+"thumb": "thumbs/Erin%20and%20Chase.jpg",
+"title": "Erin and Chase",
+"video": false
+},
+{
+"src": "Erin%20Standing.png",
+"thumb": "thumbs/Erin%20Standing.jpg",
+"title": "Erin Standing",
+"video": false
+},
+{
+"src": "Erin.JPG",
+"thumb": "thumbs/Erin.jpg",
+"title": "Erin",
+"video": false
+},
+{
+"src": "Family%20Teens.JPG",
+"thumb": "thumbs/Family%20Teens.jpg",
+"title": "Family Teens",
+"video": false
+},
+{
+"src": "Family%20Van%20Wedding.png",
+"thumb": "thumbs/Family%20Van%20Wedding.jpg",
+"title": "Family Van Wedding",
+"video": false
+},
+{
+"src": "FamilyOld.png",
+"thumb": "thumbs/FamilyOld.jpg",
+"title": "FamilyOld",
+"video": false
+},
+{
+"src": "fifty%20is%20nifty.JPG",
+"thumb": "thumbs/fifty%20is%20nifty.jpg",
+"title": "fifty is nifty",
+"video": false
+},
+{
+"src": "Foil.JPG",
+"thumb": "thumbs/Foil.jpg",
+"title": "Foil",
+"video": false
+},
+{
+"src": "FoilLaugh.JPG",
+"thumb": "thumbs/FoilLaugh.jpg",
+"title": "FoilLaugh",
+"video": false
+},
+{
+"src": "football%20trip%202%20ladies.JPG",
+"thumb": "thumbs/football%20trip%202%20ladies.jpg",
+"title": "football trip 2 ladies",
+"video": false
+},
+{
+"src": "Friend.JPG",
+"thumb": "thumbs/Friend.jpg",
+"title": "Friend",
+"video": false
+},
+{
+"src": "Mom%20at%2070.png",
+"thumb": "thumbs/Mom%20at%2070.jpg",
+"title": "Mom at 70",
+"video": false
+},
+{
+"src": "Mom%20Coat%201.png",
+"thumb": "thumbs/Mom%20Coat%201.jpg",
+"title": "Mom Coat 1",
+"video": false
+},
+{
+"src": "Mom%20Coat%202.png",
+"thumb": "thumbs/Mom%20Coat%202.jpg",
+"title": "Mom Coat 2",
+"video": false
+},
+{
+"src": "Mom%20Coat%203.png",
+"thumb": "thumbs/Mom%20Coat%203.jpg",
+"title": "Mom Coat 3",
+"video": false
+},
+{
+"src": "Mom%20coat%204.png",
+"thumb": "thumbs/Mom%20coat%204.jpg",
+"title": "Mom coat 4",
+"video": false
+},
+{
+"src": "Mom%20Drink.png",
+"thumb": "thumbs/Mom%20Drink.jpg",
+"title": "Mom Drink",
+"video": false
+},
+{
+"src": "Mom%20Nose.png",
+"thumb": "thumbs/Mom%20Nose.jpg",
+"title": "Mom Nose",
+"video": false
+},
+{
+"src": "Mom%20saying%20chees.mp4",
+"thumb": "thumbs/Mom%20saying%20chees.jpg",
+"title": "Mom saying chees",
+"video": true
+},
+{
+"src": "Mom%20Stern.png",
+"thumb": "thumbs/Mom%20Stern.jpg",
+"title": "Mom Stern",
+"video": false
+},
+{
+"src": "Mom%20Turkey%20glasses.png",
+"thumb": "thumbs/Mom%20Turkey%20glasses.jpg",
+"title": "Mom Turkey glasses",
+"video": false
+},
+{
+"src": "MomFlagGlasses.JPG",
+"thumb": "thumbs/MomFlagGlasses.jpg",
+"title": "MomFlagGlasses",
+"video": false
+},
+{
+"src": "MomNose.JPG",
+"thumb": "thumbs/MomNose.jpg",
+"title": "MomNose",
+"video": false
+},
+{
+"src": "Moms%20BDay%20Party%202010%20%2832%29%20WITH%20AA.jpg",
+"thumb": "thumbs/Moms%20BDay%20Party%202010%20%2832%29%20WITH%20AA.jpg",
+"title": "Moms BDay Party 2010 (32) WITH AA",
+"video": false
+},
+{
+"src": "moms%20family%20plus%20parents.JPG",
+"thumb": "thumbs/moms%20family%20plus%20parents.jpg",
+"title": "moms family plus parents",
+"video": false
+},
+{
+"src": "MomTerribleTowel.JPG",
+"thumb": "thumbs/MomTerribleTowel.jpg",
+"title": "MomTerribleTowel",
+"video": false
+},
+{
+"src": "Monster.png",
+"thumb": "thumbs/Monster.jpg",
+"title": "Monster",
+"video": false
+},
+{
+"src": "Nev%20BDay%20Pictures_%20072.jpg",
+"thumb": "thumbs/Nev%20BDay%20Pictures_%20072.jpg",
+"title": "Nev BDay Pictures_ 072",
+"video": false
+},
+{
+"src": "Nev_Baby_02.png",
+"thumb": "thumbs/Nev_Baby_02.jpg",
+"title": "Nev_Baby_02",
+"video": false
+},
+{
+"src": "Nevin.JPG",
+"thumb": "thumbs/Nevin.jpg",
+"title": "Nevin",
+"video": false
+},
+{
+"src": "RichDarleneYoungNev.JPG",
+"thumb": "thumbs/RichDarleneYoungNev.jpg",
+"title": "RichDarleneYoungNev",
+"video": false
+},
+{
+"src": "Ron%20and%20AA%202.JPG",
+"thumb": "thumbs/Ron%20and%20AA%202.jpg",
+"title": "Ron and AA 2",
+"video": false
+},
+{
+"src": "Ron%20and%20AA.png",
+"thumb": "thumbs/Ron%20and%20AA.jpg",
+"title": "Ron and AA",
+"video": false
+},
+{
+"src": "Ron%20and%20Viking%20Hat.JPG",
+"thumb": "thumbs/Ron%20and%20Viking%20Hat.jpg",
+"title": "Ron and Viking Hat",
+"video": false
+},
+{
+"src": "ron%20doctor%20laugh.JPG",
+"thumb": "thumbs/ron%20doctor%20laugh.jpg",
+"title": "ron doctor laugh",
+"video": false
+},
+{
+"src": "ron%20doctor.JPG",
+"thumb": "thumbs/ron%20doctor.jpg",
+"title": "ron doctor",
+"video": false
+},
+{
+"src": "Ron.png",
+"thumb": "thumbs/Ron.jpg",
+"title": "Ron",
+"video": false
+},
+{
+"src": "siblings%20and%20uncle%20jim.JPG",
+"thumb": "thumbs/siblings%20and%20uncle%20jim.jpg",
+"title": "siblings and uncle jim",
+"video": false
+},
+{
+"src": "Siblings%20pillow.png",
+"thumb": "thumbs/Siblings%20pillow.jpg",
+"title": "Siblings pillow",
+"video": false
+},
+{
+"src": "Siblings.png",
+"thumb": "thumbs/Siblings.jpg",
+"title": "Siblings",
+"video": false
+},
+{
+"src": "St%20patrick%20side.png",
+"thumb": "thumbs/St%20patrick%20side.jpg",
+"title": "St patrick side",
+"video": false
+},
+{
+"src": "StPatrickViking.jpg",
+"thumb": "thumbs/StPatrickViking.jpg",
+"title": "StPatrickViking",
+"video": false
+},
+{
+"src": "Vanessa%20Selfie.png",
+"thumb": "thumbs/Vanessa%20Selfie.jpg",
+"title": "Vanessa Selfie",
+"video": false
+},
+{
+"src": "Vanessa%20young.png",
+"thumb": "thumbs/Vanessa%20young.jpg",
+"title": "Vanessa young",
+"video": false
+},
+{
+"src": "WisWarBowl.png",
+"thumb": "thumbs/WisWarBowl.jpg",
+"title": "WisWarBowl",
+"video": false
+},
+{
+"src": "With%20AB.png",
+"thumb": "thumbs/With%20AB.jpg",
+"title": "With AB",
+"video": false
+}
+];
+const grid = document.getElementById('grid');
+document.getElementById('count').textContent = items.length + ' items';
+items.forEach((it, i) => {
+  const b = document.createElement('button');
+  b.className = 'item';
+  b.innerHTML = `<img loading="lazy" alt=""><span></span>${it.video ? '<div class="play">&#9654; video</div>' : ''}`;
+  b.querySelector('img').src = it.thumb;
+  b.querySelector('img').alt = it.title;
+  b.querySelector('span').textContent = it.title;
+  b.onclick = () => show(i);
+  grid.appendChild(b);
+});
+
+const lb = document.getElementById('lb'), media = document.getElementById('lbMedia');
+let cur = 0;
+function show(i) {
+  cur = (i + items.length) % items.length;
+  const it = items[cur];
+  media.innerHTML = '';
+  const el = document.createElement(it.video ? 'video' : 'img');
+  if (it.video) { el.controls = true; el.autoplay = true; el.poster = it.thumb; } else { el.alt = it.title; }
+  el.src = it.src;
+  media.appendChild(el);
+  document.getElementById('lbTitle').textContent = it.title;
+  document.getElementById('lbLink').href = it.src;
+  lb.classList.add('open');
+}
+function close() { lb.classList.remove('open'); media.innerHTML = ''; }
+lb.querySelector('.close').onclick = close;
+lb.querySelector('.prev').onclick = () => show(cur - 1);
+lb.querySelector('.next').onclick = () => show(cur + 1);
+lb.onclick = e => { if (e.target === lb) close(); };
+document.addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') close();
+  if (e.key === 'ArrowLeft') show(cur - 1);
+  if (e.key === 'ArrowRight') show(cur + 1);
+});
+</script>
+</body>
+</html>
