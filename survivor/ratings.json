@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-04",
   "source": "Claude API - web search synthesis",
   "players": {
     "Aaliyah Puglia": {
@@ -8,9 +8,9 @@
       "eliminatedWeek": 1
     },
     "Alexis Levine": {
-      "rating": 9,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 16,
+      "status": "OUT",
+      "eliminatedWeek": 5
     },
     "Ana Sani": {
       "rating": 20,
@@ -23,32 +23,32 @@
       "eliminatedWeek": null
     },
     "Brady Booker": {
-      "rating": 14,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 13,
+      "status": "OUT",
+      "eliminatedWeek": 7
     },
     "Carter Krull": {
       "rating": 8,
-      "status": "IN",
-      "eliminatedWeek": null
+      "status": "OUT",
+      "eliminatedWeek": 10
     },
     "Cristian Chavez": {
-      "rating": 15,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 7,
+      "status": "OUT",
+      "eliminatedWeek": 11
     },
     "Danny Kilby": {
-      "rating": 7,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 12,
+      "status": "OUT",
+      "eliminatedWeek": 8
     },
     "Devin Way": {
-      "rating": 1,
+      "rating": 3,
       "status": "IN",
       "eliminatedWeek": null
     },
     "Eric Macksoud": {
-      "rating": 13,
+      "rating": 6,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -58,34 +58,34 @@
       "eliminatedWeek": 4
     },
     "Kristin Flickinger": {
-      "rating": 10,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 11,
+      "status": "OUT",
+      "eliminatedWeek": 8
     },
     "Lewis Kelly": {
-      "rating": 12,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 10,
+      "status": "OUT",
+      "eliminatedWeek": 9
     },
     "Linnea Capobianco": {
-      "rating": 6,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 15,
+      "status": "OUT",
+      "eliminatedWeek": 5
     },
     "Maggie Nestor": {
-      "rating": 11,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 9,
+      "status": "OUT",
+      "eliminatedWeek": 10
     },
     "Mike Pinsky": {
-      "rating": 16,
+      "rating": 4,
       "status": "IN",
       "eliminatedWeek": null
     },
     "Ori Jean-Charles": {
-      "rating": 4,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 14,
+      "status": "OUT",
+      "eliminatedWeek": 6
     },
     "Patt Cannaday": {
       "rating": 18,
@@ -98,16 +98,16 @@
       "eliminatedWeek": 3
     },
     "Sharonda Cox": {
-      "rating": 5,
+      "rating": 1,
       "status": "IN",
       "eliminatedWeek": null
     },
     "Thien An Nguyen": {
-      "rating": 3,
+      "rating": 5,
       "status": "IN",
       "eliminatedWeek": null
     }
   },
-  "episode": 4,
-  "commentary": "Episode 4 of Survivor 51 delivered the season's first tribe swap, dissolving the original two-tribe setup into three: the new yellow Toka (Mike, Carter, Brady, Thien An, Maggie, Kristin), the new purple Savu (Devin, Jelly, Ori, Alexis, and Jenna), and the freshly minted red Dina tribe (Kilby, Lewis, Sharonda, Eric, Linnea, and Cristian), who were forced to start from scratch at a new beach. Dina won the combined reward and immunity challenge outright, while Toka finished second and also earned safety, leaving the five-person Savu tribe to face Tribal Council. On Savu, Alexis and Jenna emerged as the two targets, but the Helicopter Alliance trio of Devin, Jelly, and Ori \u2014 reunited for the first time since the opening days \u2014 coalesced around keeping Alexis, who had begun pitching a cross-tribe bond, over Jenna, who was viewed as untrustworthy given her prior alliance history against Devin and Jelly. Jenna was voted out 4-1, becoming the fifth player eliminated from the season.\n\nDevin sits at the top of the rankings because he is the gravitational center of the game's most durable alliance \u2014 the Helicopter Alliance with Jelly and Ori \u2014 which survived the swap intact and is now enriched by Alexis as a working number on new Savu. Jelly remains second because she holds a hidden immunity idol that not even Devin knows about, giving her a layer of independence and insurance no one else currently enjoys. Thien An, who orchestrated the Patt blindside and is already building cross-tribe trust with Carter on new Toka, holds third; she is viewed as a strong strategic mind but is not yet seen as a threat, a dangerous combination. Ori slides to fourth because the showmance energy with Jelly is raising his visibility, though his physical dominance and day-one alliance ties remain significant assets. Sharonda, Linnea, and the Dina majority round out the upper middle, having won the challenge and largely avoided drama, though the emerging Kilby-Eric \"Lover Boys\" bromance is already creating cracks that Sharonda and Linnea are actively monitoring.\n\nOn the vulnerable end, Mike Pinsky tumbles to last because, following Patt's exit, he is openly scrambling on new Toka \u2014 pitching himself to Maggie, Kristin, and Thien An as a free agent, only to be seen as erratic and untrustworthy by all of them. Brady is also deeply exposed, possessing only Mike as an apparent ally and carrying the emotional baggage of being blindsided. Cristian is low-profile on Dina but largely invisible in the strategic narrative. Lewis, while part of the Dina majority on paper, is noted as a potential odd man out if the Kilby-Eric bond deepens, and Eric's too-obvious alliance-making has flagged him as a liability to the original Savu members on his tribe. The game's swing points heading into Episode 5 will likely be whether Dina's numbers hold against the Lover Boys fracture and whether Mike or Brady can find a foothold on new Toka before the merge window opens."
+  "episode": 11,
+  "commentary": "Episode 11 of Survivor 51 was arguably Sharonda Cox's most dominant showing yet. She won a grueling journey challenge to claim the Safety Without Choice advantage, then followed it up by winning the immunity challenge. At Tribal Council she deployed the Safety Without Choice to send Devin Way away safe but voteless, neutering the biggest strategic threat in the room while keeping her own hands clean. The episode also flushed Carter Krull's hidden immunity idol out of the game \u2014 Cristian Chavez was voted out 4-2 with it still in his pocket, having been lulled into a false sense of security when Eric Macksoud's last-minute scheming appeared to redirect the target onto Eric himself. It was a staggering blunder that ended Cristian's game and permanently removed an idol from play.\n\nSharonda retains the top ranking by a wide margin. She has now personally engineered or co-engineered three consecutive eliminations, owns strong jury relationships, won individual immunity, and wielded an advantage flawlessly \u2014 all in a single episode. Her edit and strategic throughline are pointing squarely toward a winner. Jelly moves up to second: she successfully extracted Devin's Extra Vote by feeding him a false Knowledge Is Power scare, flipped intelligence about Devin's plans into credit with Cristian, and ended the episode holding an Extra Vote advantage. She is playing both sides with precision and has a growing r\u00e9sum\u00e9. Devin drops to third; he remains a physical and strategic threat with demonstrated move-making ability, but losing his Extra Vote through a Jelly-orchestrated con and being sidelined at the critical Tribal Council by Sharonda's advantage undercuts his positioning. Mike holds fourth \u2014 steady and jury-safe, but increasingly a passenger in an episode dominated by others. Thien An is fifth; with Maggie and Carter gone she is truly alone and will need to win challenges or find cracks to survive deep. Eric falls to sixth after a chaotic episode in which he blew up plans at Tribal Council, saw his Shot in the Dark come back not safe, and drew the ire of the dominant Helicopter Alliance \u2014 he is squarely on the outs heading into the Final 6."
 }
