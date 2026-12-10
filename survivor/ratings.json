@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-10",
   "source": "Claude API - web search synthesis",
   "players": {
     "Aaliyah Puglia": {
@@ -43,12 +43,12 @@
       "eliminatedWeek": 8
     },
     "Devin Way": {
-      "rating": 3,
+      "rating": 5,
       "status": "IN",
       "eliminatedWeek": null
     },
     "Eric Macksoud": {
-      "rating": 6,
+      "rating": 4,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -78,7 +78,7 @@
       "eliminatedWeek": 10
     },
     "Mike Pinsky": {
-      "rating": 4,
+      "rating": 3,
       "status": "IN",
       "eliminatedWeek": null
     },
@@ -103,11 +103,11 @@
       "eliminatedWeek": null
     },
     "Thien An Nguyen": {
-      "rating": 5,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 6,
+      "status": "OUT",
+      "eliminatedWeek": 12
     }
   },
-  "episode": 11,
-  "commentary": "Episode 11 of Survivor 51 was arguably Sharonda Cox's most dominant showing yet. She won a grueling journey challenge to claim the Safety Without Choice advantage, then followed it up by winning the immunity challenge. At Tribal Council she deployed the Safety Without Choice to send Devin Way away safe but voteless, neutering the biggest strategic threat in the room while keeping her own hands clean. The episode also flushed Carter Krull's hidden immunity idol out of the game \u2014 Cristian Chavez was voted out 4-2 with it still in his pocket, having been lulled into a false sense of security when Eric Macksoud's last-minute scheming appeared to redirect the target onto Eric himself. It was a staggering blunder that ended Cristian's game and permanently removed an idol from play.\n\nSharonda retains the top ranking by a wide margin. She has now personally engineered or co-engineered three consecutive eliminations, owns strong jury relationships, won individual immunity, and wielded an advantage flawlessly \u2014 all in a single episode. Her edit and strategic throughline are pointing squarely toward a winner. Jelly moves up to second: she successfully extracted Devin's Extra Vote by feeding him a false Knowledge Is Power scare, flipped intelligence about Devin's plans into credit with Cristian, and ended the episode holding an Extra Vote advantage. She is playing both sides with precision and has a growing r\u00e9sum\u00e9. Devin drops to third; he remains a physical and strategic threat with demonstrated move-making ability, but losing his Extra Vote through a Jelly-orchestrated con and being sidelined at the critical Tribal Council by Sharonda's advantage undercuts his positioning. Mike holds fourth \u2014 steady and jury-safe, but increasingly a passenger in an episode dominated by others. Thien An is fifth; with Maggie and Carter gone she is truly alone and will need to win challenges or find cracks to survive deep. Eric falls to sixth after a chaotic episode in which he blew up plans at Tribal Council, saw his Shot in the Dark come back not safe, and drew the ire of the dominant Helicopter Alliance \u2014 he is squarely on the outs heading into the Final 6."
+  "episode": 12,
+  "commentary": "Episode 12, titled 'My Time Is Up,' was a chaotic, emotion-driven hour that sent Thien An Nguyen to the jury in a 4-2 vote, locking in her 6th-place finish and setting the Final Five of Sharonda Cox, Angelica 'Jelly' Loblack, Mike Pinsky, Eric Macksoud, and Devin Way for the December 16 finale. The episode's central drama stemmed from the loved ones visit: Jelly won the reward challenge by a razor-thin margin over Thien An, then chose to bring Mike and Sharonda rather than her closest ally Devin. That exclusion cracked Devin open emotionally, and he spiraled into a Tribal Council tirade in which he openly named Jelly, Sharonda, and Mike as a top-three threat \u2014 a move Sharonda called 'pandering to the jury.' The outburst prompted Sharonda and Jelly to abandon their agreed-upon plan to vote out Eric and instead flip the vote onto Thien An. The final tally had Mike, Jelly, Sharonda, and Eric voting Thien An, while Devin and Thien An cast their votes for Eric. Mike also won his third individual immunity challenge of the season, foiling the plan to target him that had been forming around Devin.\n\nSharonda remains the top-ranked player heading into the finale. She holds a tethered idol inherited from Kristin Flickinger, has two immunity wins to her name, orchestrated the Cristian blindside in Episode 11, and continues to be the calm, decisive hand steering votes at Tribal Council. Her read in Episode 12 \u2014 that Devin was playing emotionally rather than strategically \u2014 led directly to the vote flip, demonstrating sharp situational awareness. Jelly ranks second; she has been Sharonda's most loyal partner and won two challenges herself, though her decision to exclude Devin from the reward and her willingness to burn him at Tribal may cost her jury votes if Devin's jury speech resonates. Statistical models give Sharonda a significantly higher probability of making the Final Three than any other remaining player, with Jelly second and Mike third.\n\nMike rises to third in these rankings following his immunity win on his birthday, which was his third individual immunity necklace. He has quietly maneuvered into a position where multiple factions consider him a number, and his challenge prowess makes him a genuine threat to run the table in the finale. Eric climbs to fourth: having survived a close call when the vote was originally meant for him, he is now unexpectedly valuable as a free agent who Sharonda has been courting as a number. Devin drops to fifth and last. His emotional meltdown at Tribal Council cost him an ally in Thien An, further fractured his relationship with Jelly and Sharonda, and may have already poisoned his jury narrative. He is openly at odds with the dominant duo heading into the finale, and without winning immunity or engineering a dramatic counter-move, his path to the million is exceedingly narrow."
 }
