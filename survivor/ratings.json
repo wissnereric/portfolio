@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "source": "Claude API - web search synthesis",
   "players": {
     "Aaliyah Puglia": {
@@ -18,9 +18,9 @@
       "eliminatedWeek": 2
     },
     "Angelica \"Jelly\" Loblack": {
-      "rating": 2,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 4,
+      "status": "OUT",
+      "eliminatedWeek": 13
     },
     "Brady Booker": {
       "rating": 13,
@@ -43,14 +43,14 @@
       "eliminatedWeek": 8
     },
     "Devin Way": {
-      "rating": 5,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 3,
+      "status": "OUT",
+      "eliminatedWeek": 13
     },
     "Eric Macksoud": {
-      "rating": 4,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 2,
+      "status": "OUT",
+      "eliminatedWeek": 13
     },
     "Jenna Doore": {
       "rating": 17,
@@ -78,9 +78,9 @@
       "eliminatedWeek": 10
     },
     "Mike Pinsky": {
-      "rating": 3,
-      "status": "IN",
-      "eliminatedWeek": null
+      "rating": 5,
+      "status": "OUT",
+      "eliminatedWeek": 13
     },
     "Ori Jean-Charles": {
       "rating": 14,
@@ -99,8 +99,8 @@
     },
     "Sharonda Cox": {
       "rating": 1,
-      "status": "IN",
-      "eliminatedWeek": null
+      "status": "OUT",
+      "eliminatedWeek": 13
     },
     "Thien An Nguyen": {
       "rating": 6,
@@ -109,5 +109,5 @@
     }
   },
   "episode": 13,
-  "commentary": "Episode 13 of Survivor 51, titled 'Heavy Is the Head That Wears the Crown,' is the three-hour season finale airing on Wednesday, December 16, 2026 \u2014 five days from now. No reliable recap or elimination data exists yet for that episode, so no new placements can be assigned and the previous rankings remain unchanged heading into the finale.\n\nThe Final 5 was set by last week's Episode 12, 'My Time Is Up,' in which Mike Pinsky won his third individual immunity challenge of the season, shielding himself from the vote and enabling the alliance of Jelly, Mike, and Sharonda to send Thien An Nguyen home in a 4-2 vote over Eric Macksoud. Devin Way had promised Thien An a spot in the Final 5 and pushed to redirect votes toward Eric, but was overruled. The loved ones visit that dominated Episode 12 also created friction when Jelly won the reward challenge and chose to bring Mike and Sharonda rather than Devin, leaving Devin furious and further isolating him heading into the finale.\n\nSharonda remains the top-ranked player due to her strong jury relationships, strategic positioning at the center of the dominant alliance, and relatively low challenge threat profile that makes her easy to bring to the end. Jelly follows closely after demonstrating her first individual challenge win and playing a deft social game, though her reward decision may have cost her goodwill with Devin. Mike's three immunity wins make him a compelling finalist but a potential goat if the jury views him as coattail-riding; Eric has survived as an outsider longer than expected and could be a surprise finalist; and Devin enters the finale isolated and emotionally raw, making him the least likely to win barring a dramatic late run."
+  "commentary": "Episode 13 of Survivor 51, titled 'Heavy Is the Head That Wears the Crown,' served as the season finale and resolved all five remaining placements in a single jam-packed three-hour broadcast. The episode opened with lingering fallout from the previous Tribal Council, as Devin had an emotional reckoning with Sharonda and Jelly, whose Helicopter Alliance had shown cracks. Despite the turbulence, the core trio ultimately held together long enough to execute the first critical vote of the finale. Mike Pinsky, long viewed as a physical threat, was unanimously voted out in fifth place after the group determined he posed the greatest challenge threat heading into the final immunity run, and because his jury relationships were also deemed the weakest of the group.\n\nEric Macksoud then delivered the most shocking moment of the season by winning the final immunity challenge \u2014 a puzzle-heavy competition that few expected him to dominate. Faced with an enormous decision, Eric chose to bring Sharonda to the Final Three and sent Jelly and Devin to the fire-making challenge instead. In an agonizing duel, the two friends and alliance partners were forced to compete directly against each other. After a lengthy stalemate that required both players to restart, Devin ultimately prevailed in overtime, burning through his rope to eliminate Jelly in fourth place and earn his spot in the Final Three alongside Sharonda and Eric.\n\nAt Final Tribal Council, neither Devin's emotional and transparent game nor Eric's social empathy and surprise immunity win were enough to overcome Sharonda Cox's masterful, complete, and historically dominant performance. Sharonda was awarded the title of Sole Survivor by a perfect 9-0-0 jury vote, becoming the first woman in Survivor history to achieve a 'perfect game' \u2014 never receiving a single vote against her across the entire season while also earning every juror's vote at the end. Her combination of expert strategy, rock-solid relationships, and clutch immunity wins made her the runaway winner and cemented her legacy as one of the great Survivor champions. With Sharonda's victory, all 21 castaways have now received their final placements and the season is complete."
 }
