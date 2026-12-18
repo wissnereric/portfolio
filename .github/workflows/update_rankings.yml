@@ -1,9 +1,10 @@
 name: Update Survivor Rankings
 
 on:
-  schedule:
-    # Every Thursday at 19:00 UTC (3pm EDT / 2pm EST)
-    - cron: "0 19 * * 4"
+  # Paused after the Survivor 51 finale (2026-12-18) - uncomment next season
+  # schedule:
+  #   # Every Thursday at 19:00 UTC (3pm EDT / 2pm EST)
+  #   - cron: "0 19 * * 4"
   workflow_dispatch:
 
 jobs:
